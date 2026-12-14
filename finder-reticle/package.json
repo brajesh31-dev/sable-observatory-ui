@@ -1,0 +1,36 @@
+{
+  "name": "@brajesh31-dev/sable-observatory-ui-finder-reticle",
+  "version": "1.0.0",
+  "description": "Bring a guide star into focus by moving either side of the focal plane.",
+  "author": "Brajesh Kumar",
+  "license": "MIT",
+  "type": "module",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/sable-observatory-ui.git",
+    "directory": "finder-reticle"
+  },
+  "homepage": "https://brajesh31-dev.github.io/sable-observatory-ui/finder-reticle/",
+  "bugs": {
+    "url": "https://github.com/brajesh31-dev/sable-observatory-ui/issues"
+  },
+  "exports": "./finder-reticle.js",
+  "files": [
+    "finder-reticle.js",
+    "LICENSE",
+    "README.md"
+  ],
+  "keywords": [
+    "astronomy",
+    "optics",
+    "web-components",
+    "animation",
+    "accessible"
+  ],
+  "publishConfig": {
+    "access": "public"
+  },
+  "engines": {
+    "node": ">=22"
+  }
+}
