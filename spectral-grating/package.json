@@ -1,0 +1,36 @@
+{
+  "name": "@brajesh31-dev/sable-observatory-ui-spectral-grating",
+  "version": "1.0.0",
+  "description": "Move a witness marker across an illustrative 380–740 nm band and read a numeric wavelength.",
+  "author": "Brajesh Kumar",
+  "license": "MIT",
+  "type": "module",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/sable-observatory-ui.git",
+    "directory": "spectral-grating"
+  },
+  "homepage": "https://brajesh31-dev.github.io/sable-observatory-ui/spectral-grating/",
+  "bugs": {
+    "url": "https://github.com/brajesh31-dev/sable-observatory-ui/issues"
+  },
+  "exports": "./spectral-grating.js",
+  "files": [
+    "spectral-grating.js",
+    "LICENSE",
+    "README.md"
+  ],
+  "keywords": [
+    "astronomy",
+    "optics",
+    "web-components",
+    "animation",
+    "accessible"
+  ],
+  "publishConfig": {
+    "access": "public"
+  },
+  "engines": {
+    "node": ">=22"
+  }
+}
