@@ -1,0 +1,61 @@
+{
+  "name": "@brajesh31-dev/sable-observatory-ui",
+  "version": "1.0.0",
+  "description": "Eight analog celestial instruments with original optics illustration and native controls.",
+  "author": "Brajesh Kumar",
+  "license": "MIT",
+  "type": "module",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/sable-observatory-ui.git"
+  },
+  "homepage": "https://brajesh31-dev.github.io/sable-observatory-ui/",
+  "bugs": {
+    "url": "https://github.com/brajesh31-dev/sable-observatory-ui/issues"
+  },
+  "exports": {
+    ".": "./sable-observatory-ui.js",
+    "./aperture-wheel": "./aperture-wheel/aperture-wheel.js",
+    "./transit-clock": "./transit-clock/transit-clock.js",
+    "./declination-yoke": "./declination-yoke/declination-yoke.js",
+    "./parallax-slider": "./parallax-slider/parallax-slider.js",
+    "./star-catalog": "./star-catalog/star-catalog.js",
+    "./occultation-mask": "./occultation-mask/occultation-mask.js",
+    "./spectral-grating": "./spectral-grating/spectral-grating.js",
+    "./finder-reticle": "./finder-reticle/finder-reticle.js"
+  },
+  "files": [
+    "sable-observatory-ui.js",
+    "README.md",
+    "LICENSE",
+    "NOTICE",
+    "custom-elements.json",
+    "aperture-wheel/aperture-wheel.js",
+    "transit-clock/transit-clock.js",
+    "declination-yoke/declination-yoke.js",
+    "parallax-slider/parallax-slider.js",
+    "star-catalog/star-catalog.js",
+    "occultation-mask/occultation-mask.js",
+    "spectral-grating/spectral-grating.js",
+    "finder-reticle/finder-reticle.js"
+  ],
+  "keywords": [
+    "astronomy",
+    "optics",
+    "web-components",
+    "animation",
+    "accessible"
+  ],
+  "publishConfig": {
+    "access": "public"
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "test": "node --test test/*.test.mjs",
+    "build": "node scripts/build.mjs",
+    "pack": "node scripts/pack.mjs",
+    "test:browser": "node test/browser.cjs"
+  }
+}
