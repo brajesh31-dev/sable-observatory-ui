@@ -1,0 +1,15 @@
+# Sable Observatory UI
+> Eight original astronomy-inspired native controls under MIT by Brajesh Kumar.
+
+- [README](README.md)
+- [Documentation](docs/README.md)
+- [Component API](docs/components.md)
+- [Live workbench](https://brajesh31-dev.github.io/sable-observatory-ui/)
+- [Aperture Wheel](https://brajesh31-dev.github.io/sable-observatory-ui/aperture-wheel/): Set the opening of a six-leaf diaphragm. Each blade pivots away from the optical axis.
+- [Transit Clock](https://brajesh31-dev.github.io/sable-observatory-ui/transit-clock/): Run, pause or reset an accelerated model clock, with a continuous brass sweep arm.
+- [Declination Yoke](https://brajesh31-dev.github.io/sable-observatory-ui/declination-yoke/): Pivot a mounted telescope on its cradled axis from southern to northern declination.
+- [Parallax Slider](https://brajesh31-dev.github.io/sable-observatory-ui/parallax-slider/): Drag the observer's baseline. A foreground star shifts more than the background plate.
+- [Star Catalog](https://brajesh31-dev.github.io/sable-observatory-ui/star-catalog/): Select one of four fictional guide stars and move the reticle to its actual location on the chart.
+- [Occultation Mask](https://brajesh31-dev.github.io/sable-observatory-ui/occultation-mask/): Sweep two equal discs across an eye-piece and calculate the circular area covered.
+- [Spectral Grating](https://brajesh31-dev.github.io/sable-observatory-ui/spectral-grating/): Move a witness marker across an illustrative 380–740 nm band and read a numeric wavelength.
+- [Finder Reticle](https://brajesh31-dev.github.io/sable-observatory-ui/finder-reticle/): Bring a guide star into focus by moving either side of the focal plane.
