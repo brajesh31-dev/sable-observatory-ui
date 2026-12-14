@@ -1,0 +1,36 @@
+{
+  "name": "@brajesh31-dev/sable-observatory-ui-star-catalog",
+  "version": "1.0.0",
+  "description": "Select one of four fictional guide stars and move the reticle to its actual location on the chart.",
+  "author": "Brajesh Kumar",
+  "license": "MIT",
+  "type": "module",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/sable-observatory-ui.git",
+    "directory": "star-catalog"
+  },
+  "homepage": "https://brajesh31-dev.github.io/sable-observatory-ui/star-catalog/",
+  "bugs": {
+    "url": "https://github.com/brajesh31-dev/sable-observatory-ui/issues"
+  },
+  "exports": "./star-catalog.js",
+  "files": [
+    "star-catalog.js",
+    "LICENSE",
+    "README.md"
+  ],
+  "keywords": [
+    "astronomy",
+    "optics",
+    "web-components",
+    "animation",
+    "accessible"
+  ],
+  "publishConfig": {
+    "access": "public"
+  },
+  "engines": {
+    "node": ">=22"
+  }
+}
