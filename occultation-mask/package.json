@@ -1,0 +1,36 @@
+{
+  "name": "@brajesh31-dev/sable-observatory-ui-occultation-mask",
+  "version": "1.0.0",
+  "description": "Sweep two equal discs across an eye-piece and calculate the circular area covered.",
+  "author": "Brajesh Kumar",
+  "license": "MIT",
+  "type": "module",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/sable-observatory-ui.git",
+    "directory": "occultation-mask"
+  },
+  "homepage": "https://brajesh31-dev.github.io/sable-observatory-ui/occultation-mask/",
+  "bugs": {
+    "url": "https://github.com/brajesh31-dev/sable-observatory-ui/issues"
+  },
+  "exports": "./occultation-mask.js",
+  "files": [
+    "occultation-mask.js",
+    "LICENSE",
+    "README.md"
+  ],
+  "keywords": [
+    "astronomy",
+    "optics",
+    "web-components",
+    "animation",
+    "accessible"
+  ],
+  "publishConfig": {
+    "access": "public"
+  },
+  "engines": {
+    "node": ">=22"
+  }
+}
