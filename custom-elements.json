@@ -1,0 +1,229 @@
+{
+  "schemaVersion": "1.0.0",
+  "modules": [
+    {
+      "kind": "javascript-module",
+      "path": "aperture-wheel/aperture-wheel.js",
+      "declarations": [
+        {
+          "kind": "class",
+          "name": "SableApertureWheel",
+          "tagName": "sable-aperture-wheel",
+          "customElement": true,
+          "description": "Set the opening of a six-leaf diaphragm. Each blade pivots away from the optical axis.",
+          "events": [
+            {
+              "name": "observatory-change"
+            }
+          ]
+        }
+      ],
+      "exports": [
+        {
+          "kind": "custom-element-definition",
+          "name": "sable-aperture-wheel",
+          "declaration": {
+            "name": "SableApertureWheel",
+            "module": "aperture-wheel/aperture-wheel.js"
+          }
+        }
+      ]
+    },
+    {
+      "kind": "javascript-module",
+      "path": "transit-clock/transit-clock.js",
+      "declarations": [
+        {
+          "kind": "class",
+          "name": "SableTransitClock",
+          "tagName": "sable-transit-clock",
+          "customElement": true,
+          "description": "Run, pause or reset an accelerated model clock, with a continuous brass sweep arm.",
+          "events": [
+            {
+              "name": "observatory-change"
+            }
+          ]
+        }
+      ],
+      "exports": [
+        {
+          "kind": "custom-element-definition",
+          "name": "sable-transit-clock",
+          "declaration": {
+            "name": "SableTransitClock",
+            "module": "transit-clock/transit-clock.js"
+          }
+        }
+      ]
+    },
+    {
+      "kind": "javascript-module",
+      "path": "declination-yoke/declination-yoke.js",
+      "declarations": [
+        {
+          "kind": "class",
+          "name": "SableDeclinationYoke",
+          "tagName": "sable-declination-yoke",
+          "customElement": true,
+          "description": "Pivot a mounted telescope on its cradled axis from southern to northern declination.",
+          "events": [
+            {
+              "name": "observatory-change"
+            }
+          ]
+        }
+      ],
+      "exports": [
+        {
+          "kind": "custom-element-definition",
+          "name": "sable-declination-yoke",
+          "declaration": {
+            "name": "SableDeclinationYoke",
+            "module": "declination-yoke/declination-yoke.js"
+          }
+        }
+      ]
+    },
+    {
+      "kind": "javascript-module",
+      "path": "parallax-slider/parallax-slider.js",
+      "declarations": [
+        {
+          "kind": "class",
+          "name": "SableParallaxSlider",
+          "tagName": "sable-parallax-slider",
+          "customElement": true,
+          "description": "Drag the observer's baseline. A foreground star shifts more than the background plate.",
+          "events": [
+            {
+              "name": "observatory-change"
+            }
+          ]
+        }
+      ],
+      "exports": [
+        {
+          "kind": "custom-element-definition",
+          "name": "sable-parallax-slider",
+          "declaration": {
+            "name": "SableParallaxSlider",
+            "module": "parallax-slider/parallax-slider.js"
+          }
+        }
+      ]
+    },
+    {
+      "kind": "javascript-module",
+      "path": "star-catalog/star-catalog.js",
+      "declarations": [
+        {
+          "kind": "class",
+          "name": "SableStarCatalog",
+          "tagName": "sable-star-catalog",
+          "customElement": true,
+          "description": "Select one of four fictional guide stars and move the reticle to its actual location on the chart.",
+          "events": [
+            {
+              "name": "observatory-change"
+            }
+          ]
+        }
+      ],
+      "exports": [
+        {
+          "kind": "custom-element-definition",
+          "name": "sable-star-catalog",
+          "declaration": {
+            "name": "SableStarCatalog",
+            "module": "star-catalog/star-catalog.js"
+          }
+        }
+      ]
+    },
+    {
+      "kind": "javascript-module",
+      "path": "occultation-mask/occultation-mask.js",
+      "declarations": [
+        {
+          "kind": "class",
+          "name": "SableOccultationMask",
+          "tagName": "sable-occultation-mask",
+          "customElement": true,
+          "description": "Sweep two equal discs across an eye-piece and calculate the circular area covered.",
+          "events": [
+            {
+              "name": "observatory-change"
+            }
+          ]
+        }
+      ],
+      "exports": [
+        {
+          "kind": "custom-element-definition",
+          "name": "sable-occultation-mask",
+          "declaration": {
+            "name": "SableOccultationMask",
+            "module": "occultation-mask/occultation-mask.js"
+          }
+        }
+      ]
+    },
+    {
+      "kind": "javascript-module",
+      "path": "spectral-grating/spectral-grating.js",
+      "declarations": [
+        {
+          "kind": "class",
+          "name": "SableSpectralGrating",
+          "tagName": "sable-spectral-grating",
+          "customElement": true,
+          "description": "Move a witness marker across an illustrative 380–740 nm band and read a numeric wavelength.",
+          "events": [
+            {
+              "name": "observatory-change"
+            }
+          ]
+        }
+      ],
+      "exports": [
+        {
+          "kind": "custom-element-definition",
+          "name": "sable-spectral-grating",
+          "declaration": {
+            "name": "SableSpectralGrating",
+            "module": "spectral-grating/spectral-grating.js"
+          }
+        }
+      ]
+    },
+    {
+      "kind": "javascript-module",
+      "path": "finder-reticle/finder-reticle.js",
+      "declarations": [
+        {
+          "kind": "class",
+          "name": "SableFinderReticle",
+          "tagName": "sable-finder-reticle",
+          "customElement": true,
+          "description": "Bring a guide star into focus by moving either side of the focal plane.",
+          "events": [
+            {
+              "name": "observatory-change"
+            }
+          ]
+        }
+      ],
+      "exports": [
+        {
+          "kind": "custom-element-definition",
+          "name": "sable-finder-reticle",
+          "declaration": {
+            "name": "SableFinderReticle",
+            "module": "finder-reticle/finder-reticle.js"
+          }
+        }
+      ]
+    }
+  ]
+}
