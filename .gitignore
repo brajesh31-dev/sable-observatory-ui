@@ -1,0 +1,6 @@
+dist/
+artifacts/
+node_modules/
+evidence/
+*.tgz
+.DS_Store
