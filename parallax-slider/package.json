@@ -1,0 +1,36 @@
+{
+  "name": "@brajesh31-dev/sable-observatory-ui-parallax-slider",
+  "version": "1.0.0",
+  "description": "Drag the observer's baseline. A foreground star shifts more than the background plate.",
+  "author": "Brajesh Kumar",
+  "license": "MIT",
+  "type": "module",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/sable-observatory-ui.git",
+    "directory": "parallax-slider"
+  },
+  "homepage": "https://brajesh31-dev.github.io/sable-observatory-ui/parallax-slider/",
+  "bugs": {
+    "url": "https://github.com/brajesh31-dev/sable-observatory-ui/issues"
+  },
+  "exports": "./parallax-slider.js",
+  "files": [
+    "parallax-slider.js",
+    "LICENSE",
+    "README.md"
+  ],
+  "keywords": [
+    "astronomy",
+    "optics",
+    "web-components",
+    "animation",
+    "accessible"
+  ],
+  "publishConfig": {
+    "access": "public"
+  },
+  "engines": {
+    "node": ">=22"
+  }
+}
